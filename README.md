@@ -80,6 +80,8 @@ idf.py -p PORT flash monitor
 
 ## References
 
+- First version by ChatGPT's OpenAI (It's nice to make a big project with some errors)
+- Corrections by Claude's Anthropic (It's the best about program)
 - Example Arduino (Arduino_GFX) : https://github.com/moononournation/Arduino_GFX
 - Project ESP-IDF + LVGL 8 for the same circuit : https://github.com/NorthernMan54/JC3248W535EN
 
