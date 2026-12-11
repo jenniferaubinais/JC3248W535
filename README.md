@@ -2,8 +2,7 @@
 
 Graphic demonstration about tactile screen **Guition JC3248W535** (3,5 pouces).
 
-<img src="docs/ecran.png" alt="Ecran" width="300" />
-![Écran de la démonstration](docs/ecran.png)
+<img src="docs/ecran.png" alt="Ecran" width="400" />
 
 ## Matériel
 
